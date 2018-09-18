@@ -1,4 +1,4 @@
-# ObjectFinder 5.7
+# ObjectFinder User Guide
 
 ### Quick guide
 
