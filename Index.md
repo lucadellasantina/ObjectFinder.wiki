@@ -19,6 +19,3 @@
 
 1. [Detection algorithm](FindObjects)
 2. [File Format](FileFormat)
-
-***
-Copyright 2016-2018 Luca Della Santina
