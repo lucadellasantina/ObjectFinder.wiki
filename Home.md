@@ -8,11 +8,12 @@
 ***
 ### App functionalities
 
-1. [Detect objects](TabDetect)
-1. [Report results](TabReport)
-1. [Automation](TabAutomate)
-1. [Colocalization](TabColocalize)
-1. [Machine learning](TabNeuralNet)
+1. [Detect objects](Detect)
+1. [Report results](Report)
+1. [Batch processing](Automate)
+1. [Nearest neighbor analysis](NearestNeighbor)
+1. [Colocalization analysis](Colocalization)
+1. [Machine learning](NeuralNet)
 
 ***
 ### Technical docs
