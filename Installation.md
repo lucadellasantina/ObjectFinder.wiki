@@ -3,8 +3,9 @@
 1. Download the latest release from [ObjectFinder website](https://lucadellasantina.github.io/ObjectFinder/), using the download button on the top-left corner of the page.
 1. Start MATLAB and select the "Apps" tab
 1. Select "Install App" and choose the downloaded ObjectFinder.mlappinstall file
-
 ![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/Installation_install.png)
+
+to update ObjectFinder to a new version, repeat steps 1 to 3, you'll be prompted the following dialog:
 ![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/Installation_update.png)
 
 **Remove ObjectFinder:**
