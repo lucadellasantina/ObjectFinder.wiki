@@ -14,6 +14,7 @@
 1. [Nearest neighbor analysis](NearestNeighbor)
 1. [Colocalization analysis](Colocalization)
 1. [Machine learning](NeuralNet)
+1. [Troubleshooting](Troubleshooting)
 
 ***
 ### Technical docs
