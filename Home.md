@@ -1,4 +1,4 @@
-# ObjectFinder User Guide
+# ObjectFinder User Manual
 
 ### Quick guide
 
