@@ -4,6 +4,7 @@
 1. Start MATLAB and select the "Apps" tab
 1. Select "Install App" and choose the downloaded ObjectFinder.mlappinstall file
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/Installation_install.png)
 ![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/Installation_update.png)
 
 **Remove ObjectFinder:**
