@@ -1,13 +1,13 @@
-### ObjectFinder user manual
+# ObjectFinder 5.6 user manual
 
 ***
-# Quick guide
+### Quick guide
 
 1. [Installation](Installation)
 1. [First time use](FirstTimeUse)
 
 ***
-# App functionalities
+### App functionalities
 
 1. [Detect objects](TabDetect)
 1. [Report results](TabReport)
