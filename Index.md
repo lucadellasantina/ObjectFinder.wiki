@@ -1,4 +1,4 @@
-# ObjectFinder 5.6 user manual
+# ObjectFinder 5.6
 
 ***
 ### Quick guide
