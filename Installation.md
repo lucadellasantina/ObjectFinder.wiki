@@ -9,3 +9,10 @@
 1. Start MATLAB and select the "Apps" tab
 1. Right-click on ObjectFinder's icon and select "Uninstall"
 
+**Check currently installed version:**
+
+1. Start MATLAB and select the "Apps" tab
+1. Move the mouse over ObjectFinder's icon
+
+
+
