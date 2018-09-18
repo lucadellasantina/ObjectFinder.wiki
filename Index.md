@@ -1,12 +1,13 @@
 ### ObjectFinder user manual
 
 ***
-
+# Quick guide
 
 1. [Installation](Installation)
 1. [First time use](FirstTimeUse)
 
 ***
+# App functionalities
 
 1. [Detect objects](TabDetect)
 1. [Report results](TabReport)
