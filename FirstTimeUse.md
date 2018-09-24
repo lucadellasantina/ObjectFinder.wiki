@@ -7,6 +7,7 @@ Start Objectfinder and use the main toolbar to perform all the steps of the anal
 
 1. "Select Folder" to choose "MyExperiment" as the current working folder to use for analysis.
 1. "Choose Images" to tell ObjectFinder which image contains the structures to recognize. You can also specify a 3D binary mask to limit the search only to the masked region.
+
 ![](https://lucadellasantina.github.io/ObjectFinder/images/Screenshot_ImageSelection.png)
 
 1. "Find Objects" to start the automatic search of objects.
