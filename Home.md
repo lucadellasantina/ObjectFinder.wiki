@@ -20,4 +20,3 @@
 ### Technical docs
 
 * [Detection algorithm](FindObjects)
-* [File Format](FileFormat)
