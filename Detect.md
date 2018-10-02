@@ -1,35 +1,31 @@
-Detect objects tab contains the main function of ObjectFinder. 
+**Detect objects tab contains the main function of ObjectFinder.** 
 The main toolbar allows the user to:
 
-* Select Folder
+1. Select Folder
 Select an experiment folder to perform the analysis.
 Valid folders must contain a subfolder called "I" in which all the image stacks will be stored.
 Valid volume stacks are 8-bit .tif image files.
 
-* Choose image
+1. Choose image
 Select among the ones saved within the "I" folder which one is the volume stack containing the objects to detect.
 Additionally, the user may specify another channel as binary mask to restrict search operations.
 Voxel resolution is automatically loaded from the .tif file. In case it is incorrect, users may change these values manually.
 
-* Find Objects
+1. Find Objects
 This is the main function of ObjectFinder, candidate objects will be searched within the image volume according to the settings below:
+* Objects diameter range: minimum and maximum allowed object diameter within the image volume
+* Method: Iterative thresholding is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillion of objects.
+* Watershed: Split candidate objects with multiple intensity peak as individual objects using watershed segmentation
+* Block search: Search the entire volume by splitting into smaller sub-volumes. This option allows calculation of local background level when enabled, as opposed to calculating a single background level for the entire image volume.
+* Sphericity: Calculate shape properties of objects such as oblongness and major axis length
+* Minimum intensity: number of times above background level upon which to detect candidate objects
+* Start at a custom time: When enabled, delays the execution of find objects to the specified time of the day.
+* Filter objects on a single Z plane: remove all candidate objects that are spanning only across a single Z plane
+* Filter objects on the mask's edge: remove all candidate objects that are touching the edge of the search mask
+* Filter objects with unstable centroids: remove objects if their center of mass is not stable along Z
 
-Objects diameter range: minimum and maximum allowed object diameter within the image volume
-Method: Iterative thresholding is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillion of objects.
-Watershed: Split candidate objects with multiple intensity peak as individual objects using watershed segmentation
-Block search: Search the entire volume by splitting into smaller sub-volumes. This option allows calculation of local background level when enabled, as opposed to calculating a single background level for the entire image volume.
-Sphericity: Calculate shape properties of objects such as oblongness and major axis length
-Minimum intensity: number of times above background level upon which to detect candidate objects
-Start at a custom time: When enabled, delays the execution of find objects to the specified time of the day.
-Filter objects on a single Z plane: remove all candidate objects that are spanning only across a single Z plane
-Filter objects on the mask's edge: remove all candidate objects that are touching the edge of the search mask
-Filter objects with unstable centroids: remove objects if their center of mass is not stable along Z
-
-* Validate Objects  
+1. Validate Objects  
 Once found candidate objects, the user is asked to validate them using one of these approaches:
-
-Volume Inspector: inspect visually the 3D volume and validate objects either manually or by defining thresholds of the objects properties (e.g. Volume, Score, Average Intensity etc...)
-
-Bitplane Imaris: inspect visually objects by rendering them within Imaris, validate objects either manually by interacting with them or by defining filters in Imaris of the objects properties (e.g. Volume, Score, Avg Intensity etc...)
-
-Neural Net: automatically validate objects using a deep-learning classifier trained by the user
+* Volume Inspector: inspect visually the 3D volume and validate objects either manually or by defining thresholds of the objects properties (e.g. Volume, Score, Average Intensity etc...)
+* Bitplane Imaris: inspect visually objects by rendering them within Imaris, validate objects either manually by interacting with them or by defining filters in Imaris of the objects properties (e.g. Volume, Score, Avg Intensity etc...)
+* Neural Net: automatically validate objects using a deep-learning classifier trained by the user
