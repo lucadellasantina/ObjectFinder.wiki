@@ -18,3 +18,12 @@ ObjectFinder allows you to perform colocalization analysis on any detected set o
 1. From 2 sets of objects from the list to the left, the first set of objects selected will be the reference objects.
 1. Choose an overlap threshold to consider objects colocalized, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume. 
 1. Press "Nearest Neighbors"
+
+Once the colocalization analysis is done, a new item will be added to the list of processed channels.
+Optionally, you can check the box "Save colocalized as a new set of objects" to create a new set of objects in which validad objects are only the ones colocalized.
+
+**Colocalization statistics and manual verification**
+
+Select a colocalization analysis from the processed channels list to display its info and colocalization rate, in case two channels were colocalized with the objects, a double-colocalization rate will be displayed.
+
+You can manually verify colocalized and double-colocalized objects by pressing the correspondent buttons, you'll be asked to validate manually the co-localization status those objects.
