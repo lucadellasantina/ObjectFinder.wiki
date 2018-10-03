@@ -1,18 +1,21 @@
 Using the "Report" tab you can obtain and plot statistics about found objects
 Select an objects set from the top-left drop-down box to display their properties.
 
-*Plot Density*
+**Plot Density**
+
 By Depth: plots density of objects as a function of Z depth in the volume
 Along Skel: plots linear density of objects along the path of a skeleton
 As Heatmap: plots linear density of objets in the form of a 2D heatmap
 Sholl Analysis: Computes and plots the Sholl analysis of current skeleton
 
-*Plot Position*
+**Plot Position**
+
 Locations XY: plots location of each object as a circle on a Z projection
 Locations XZ: plots location of each object as a circle on a Y projection
 Create Mask: creates and saves inside the "I" folder a binary mask of all voxels belonging to valid objects
 
-*Plot Distribution*
+**Plot Distribution**
+
 Volume: plots the distribution of objects volume
 Brightness: plots the distribution of objects' brighness
 Sphericity: plots the distribution of objects' oblongness, ranging from 1 (perfect sphere) to 0 (line). Oblongness is calculated comparing the lengths of the three major axes.
