@@ -3,6 +3,10 @@ This page contains a list of common errors and ways to solve them.
 * **ObjectFinder does not start after installed**
 Please make sure that your MATLAB version meets the minimum requirements and that you have the required toolboxes.
 
+* **I cannot load my images into ObjectFinder**
+Please make sure that the images are saved into your "MyExperiment/I/" folder. Only image stacks in this folder will be recognized by ObjectFinder.
+Please make sure that your images are saved as single-channel .tif files with a bitdepth of 8-bit. You can save images from any input file format to 8-bit .tif files using the free software FIJI: http://fiji.sc/
+
 * **My computer is froze during computation, I cannot do anything else**
 Open MATLAB preferences and select "Parallel Computing Toolbox", among these preferences please make sure that "Preferred number of workers in a parallel pool" is less than the amount of cores available on your computer, usually setting a value = number of cores -1 leaves enough computational power to use the computer while ObjectFinder is running.
 
