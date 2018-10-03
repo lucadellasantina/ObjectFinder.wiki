@@ -23,4 +23,4 @@ Major axis: plots the distribution length of the objects' major axis
 
 For all distributions, values are fitted against the standard distribution specified in the drop-down box.
 
-All values plotted are also saved inside the "Results" folder as spreadsheets.
+All values plotted are also saved inside the "Results" folder as excel spreadsheets.
