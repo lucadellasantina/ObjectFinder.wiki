@@ -5,4 +5,4 @@ The detection algorithm performs segmentation of candidate objects from backgrou
 1. Verify that volume of detected objects fall within (including limit values) user-defined range of acceptable object sizes
 1. If a detected objects has more than one intensity peak, split into multiple sub-objects using watershed segmentation, verifying that watershed objects are still within the acceptable object size.
 1. Resolve duplicate objects in the overlapping regions between search blocks
-1. Accumulate objects properties such as volume, intensity, shape into a searchable structure
+1. Accumulate objects properties such as volume, intensity, shape into a searchable data structure
