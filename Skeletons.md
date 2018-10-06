@@ -1,11 +1,11 @@
 ObjectFinder supports two types of digital skeletons:
 
-* **Skeletons created with ImageJ/Fiji's Simple Neurite Tracer Plugin**
+**Skeletons created with ImageJ/Fiji's Simple Neurite Tracer Plugin**
 
 To use a skeleton of this kind, copy the skeleton (.traces file) into your Experiment/I/ folder
 When pressing "Load Images" the skeleton will be automatically converted and used by ObjectFinder
 
-* **Skeletons created with Imaris's Filament function**
+**Skeletons created with Imaris's Filament function**
 
 To sure a skeleton of this kind:
 * first install the custom Imaris XTensions that come with ObjectFinder
