@@ -20,3 +20,4 @@
 ### Technical docs
 
 * [Detection algorithm](FindObjects)
+* [Skeletons support](Skeletons)
