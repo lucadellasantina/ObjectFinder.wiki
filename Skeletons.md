@@ -1,3 +1,5 @@
+ObjectFinder makes use of digital skeletons to computer linear density of objects along the skeleton path and Sholl analysis. Support for digital skeletons of these formats is available:
+
 **Skeletons created with ImageJ/Fiji's Simple Neurite Tracer Plugin**
 
 To use a skeleton of this kind, copy the skeleton (.traces file) into your Experiment/I/ folder
