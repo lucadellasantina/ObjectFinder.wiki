@@ -1,5 +1,3 @@
-ObjectFinder supports two types of digital skeletons:
-
 **Skeletons created with ImageJ/Fiji's Simple Neurite Tracer Plugin**
 
 To use a skeleton of this kind, copy the skeleton (.traces file) into your Experiment/I/ folder
