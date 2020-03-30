@@ -1,6 +1,6 @@
 ObjectFinder allows you to perform colocalization analysis on any detected set of objects.
 
-![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize.png)
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize_mask.png)
 
 **Manual Colocalization analysis**
 
@@ -16,6 +16,8 @@ ObjectFinder allows you to perform colocalization analysis on any detected set o
 1. Press "Colocalize Binary Mask"
 
 **Automated colocalization analysis against another set of objects**
+
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize_objects.png)
 
 1. From 2 sets of objects from the list to the left, the first set of objects selected will be the reference objects.
 1. Choose an overlap threshold to consider objects colocalized, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume. 
