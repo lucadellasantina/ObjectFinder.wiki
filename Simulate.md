@@ -12,7 +12,7 @@ ObjectFinder can simulate the random assignment of specific statistics using a m
 **Simulation Settings:**
 
 * Set of test objects: Objects to be used as reference for the simulation. Default: current objects
-* # Objects to process: Total number of objects to include in the simulation. Default: all valid objects in the set.
+* Number of objects to process: Total number of objects to include in the simulation. Default: all valid objects in the set.
 * Number of iterations: Number of times objects statistic is randomly assigned. Default: 2000 times
 * Tested parameter: Parameter of test objects being randomized by the simulator.
 * Computed statistic: Readout statistic evaluated in the randomized set.
