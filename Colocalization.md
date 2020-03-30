@@ -1,5 +1,7 @@
 ObjectFinder allows you to perform colocalization analysis on any detected set of objects.
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize.png)
+
 **Manual Colocalization analysis**
 
 1. From the list to the left, select a set of objects to colocalize
