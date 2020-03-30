@@ -21,6 +21,12 @@ ObjectFinder can simulate the random assignment of specific statistics using a m
 
 **Completed simulations:**
 
+* Complete simulations: list of simulations performed on the selected set of objects, select one item from the list to enable actions (delete, test hypothesis,...) on it. 
+* Rename simulation: changes the name of selected simulation from the one automatically assigned
+* Copy simulation: duplicates the selected simulation
+* Delete simulation: removes the selected simulation from disk (This option cannot be undone).
+* Clear simulation list: removes all simulations from disk (This option cannot be undone).
+
 **Hypothesis testing:**
 
 Tests the likelihood that the empirical set of objects is drawn from randomized simulation.
