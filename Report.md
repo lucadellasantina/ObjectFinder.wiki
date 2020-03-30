@@ -1,3 +1,5 @@
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_report.png)
+
 Using the "Report" tab you can obtain and plot statistics about found objects
 Select an objects set from the top-left drop-down box to display their properties.
 
