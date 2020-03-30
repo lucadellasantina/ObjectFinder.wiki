@@ -14,6 +14,7 @@
 * [Nearest neighbor analysis](NearestNeighbor)
 * [Colocalization analysis](Colocalization)
 * [Machine learning](NeuralNet)
+* [Simulations](Simulate)
 * [Troubleshooting](Troubleshooting)
 
 ***
