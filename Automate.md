@@ -1,5 +1,7 @@
 Batch processing allows you to process multiple experiment using the same ObjectFinder settings across them.
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_automate.png)
+
 Every single experiment needs to be contained in its own folder.
 
 1. Add every experiment you want to process to the batch list using the "+" button. You can remove items with "-", clear the list with the sweep button, or reorder the list with the green arrows.
