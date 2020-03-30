@@ -1,4 +1,7 @@
 **Detect objects tab contains the main function of ObjectFinder.** 
+
+![](https://lucadellasantina.github.io/ObjectFinder/images/GUI_detect.png)
+
 The main toolbar allows the user to:
 
 1. Select Folder
