@@ -8,6 +8,7 @@ ObjectFinder can simulate the random assignment of specific statistics using a m
 * Insert: Randomly adds to the set # objects
 * Remove: Randomly removes # objects from the set
 * Simulate: Simulates the random rearrangement of tested parameter 
+* new point
 
 **Simulation Settings:**
 
