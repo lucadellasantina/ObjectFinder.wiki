@@ -1,5 +1,7 @@
 ObjectFinder allows you to perform pairwise nearest neighbor analysis on any given set of objects, this function is at the bottom of the "Report" tab.
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_report.png)
+
 1. Go to the "Report" tab
 1. Select the reference set of objects from the drop-down box at the top of the page
 1. Select the neighboring set of objects from the drop-down box at the bottom of the page
