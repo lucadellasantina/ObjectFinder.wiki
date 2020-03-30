@@ -1,0 +1,1 @@
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_simulate.png)
