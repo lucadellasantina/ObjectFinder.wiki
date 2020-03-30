@@ -1,5 +1,7 @@
 ObjectFinder allows you to train a custom deep-learning neural network model in order to automate the process of object validation.
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_neuralnet.png)
+
 In order to do so, you need first to create a training dataset with previously analysed experiments, in which the validity of objects was carefully evaluated by an expert.
 
 **Training a custom deep-learning neural network**
