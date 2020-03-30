@@ -1,6 +1,6 @@
 **Detect objects tab contains the main function of ObjectFinder.** 
 
-![](https://lucadellasantina.github.io/ObjectFinder/images/GUI_detect.png)
+![](https://lucadellasantina.github.io/ObjectFinder/images_wiki/GUI_detect.png)
 
 The main toolbar allows the user to:
 
