@@ -28,3 +28,7 @@ Tests the likelihood that the empirical set of objects is drawn from randomized 
 * Null Hypothesis: This is the null hypothesis being tested by the randomization test
 * Significance level: P-value below which the null hypothesis is rejected
 * Two tailed test: Tests whether the null hypothesis is to be rehected on both ends of the randomized distribution
+
+**Technical details:**
+
+ObjectFinder uses a [Mersenne Twister](https://en.wikipedia.org/wiki/Mersenne_Twister)r as default pseudorandom number generator for the Monte-Carlo simulations
