@@ -30,10 +30,10 @@ It opens the Sliced Volume Inspector to validate the detected objects of an imag
 Below the main toolbar information about our current project is displayed on 5 tabs:
 
 * Objects: It shows objects previously found in the selected image for this project. Objects may be:
-* *Renamed
-**Copied
-**Erased 
-**Visualised as a map of their position
+** Renamed
+** Copied
+** Erased 
+** Visualised as a map of their position
 
 * Choose Image: Select will image will be analysed among the ones saved within the "I" folder.
 
