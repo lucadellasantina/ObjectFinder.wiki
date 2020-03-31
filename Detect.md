@@ -4,10 +4,24 @@
 
 The main toolbar allows the user to:
 
-1. Select Folder
+* Create New Project
+Select the Location, the Images and Masks to be analysed for a new project.
+ 
+* Open Project
 Select an experiment folder to perform the analysis.
 Valid folders must contain a subfolder called "I" in which all the image stacks will be stored.
 Valid volume stacks are 8-bit .tif image files.
+
+*Choose settings
+Respond a few questions about the images to be analyzed for ObjectFinder to determine the best settings for it.
+
+*Detect Objects
+This is the main function of ObjectFinder, candidate objects will be searched within the present image volume according to the settings below using the masks and skeletons selected.
+
+*Validate Objects
+It opens the Sliced Volume Inspector to validate the detected objects of an image. The validation may be done manually selecting each object or many objects at the same time by encircling them using the lasso tool.
+Additionally, two filters may be added to exclude objects by Score/Volume/Brightness/Roundness/Major Axis Length/Z position.
+Validation changes may be saved onto the current set of objects or onto a new set.
 
 1. Choose image
 Select among the ones saved within the "I" folder which one is the volume stack containing the objects to detect.
@@ -15,7 +29,7 @@ Additionally, the user may specify another channel as binary mask to restrict se
 Voxel resolution is automatically loaded from the .tif file. In case it is incorrect, users may change these values manually.
 
 1. Find Objects
-This is the main function of ObjectFinder, candidate objects will be searched within the image volume according to the settings below:
+
 
 1. Validate Objects  
 Once found candidate objects, the user is asked to validate them using one of these approaches:
