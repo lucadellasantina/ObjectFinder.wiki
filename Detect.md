@@ -4,7 +4,7 @@
 
 The main toolbar allows the user to:
 
-** 1. Create New Project:**
+1.**Create New Project:**
 Select the Location, the Images and Masks to be analysed for a new project.
  
 ** 1. Open Project:**
