@@ -4,21 +4,38 @@ ObjectFinder allows you to train a custom deep-learning neural network model in 
 
 In order to do so, you need first to create a training dataset with previously analysed experiments, in which the validity of objects was carefully evaluated by an expert.
 
-**Training a custom deep-learning neural network**
+**Neural Networks (top panel)**
 
-1. Select the "Neural Net" tab
-1. Add to the list of training dataset all the analysed experimends you want to use to train the network using the "+" button.
-1. Choose training settings
-1. Choose the network model among the available ones
-1. Press "Generate Training Dataset" to generate images that will be used to train the neural network, please make sure you have enough space in the disk drive of the training folder.
-1. Press "Train Neural Network" to start the training, a dialog with progress of the training and statistics about accuracy and loss of the network will be displayed
+1. **Create Network** will create a new neural network from the Target/NetType/Net Model selected.
+1. **Delete Network:** deletes the selected network from the list. This action is permanent.
+1. **Duplicate Network:** creates a copy of the network selected from the list
+1. **Network Information:** Displays the structure of the selected network with detailed information on each layer
+1. **Rename Network:** Assigns a new name to the network selected from the list
+1. **Export Network:** Saves network to the specified location. The network file will be names {Unique-ID}.mat and can be shared with others / attached as supplementary data to the publication.
+1. **Import Network:** Imports a network saved with export network from selected file into the local list.
 
-**Validate objects using a trained neural network**
-1. Select the "Detect" tab
-1. Under validation settings, select "Neural Net" as validation tool
-1. Select desired neural network model among the ones trained available in the "Neural Net" drop-down box
-1. Press "Validate Objects"
+**Projects to use as training data (middle panel)** 
 
+Here you can add and manage which projects to use as training data for the selected network:
+
+* **Add project**: Add a single project to the list by selecting its folder from disk
+* **Add all projects within home folder:** Adds all subbfolders of selected home folder as projects to be used as training data
+* **Remove project:** Removes selected project from the list of training. This actions does NOT delete the project from disk.
+* **Clear projects:** Removes all the projects from the list. This action does NOT delete projects from disk.
+* **Reorder projects:** Green buttons reorders selected project in the list by moving it up or down in order of use.
+* **Objects:** Defines which objects to use to train the neural net, select "Use all available objects sets" to use all found objects instead of a speficic name.
+
+**Training Settings**
+
+This section allows you to define custom settings for the training of the selected neural net:
+* **Training/Testing ratio:** Defines the fraction of objects to be used for training vs validation of the model (default = 70%)
+* **Learning Rage:** Defines the rate at which the neural network learns during the training process (default = 10e-2)
+* **Momentum:** Defines how much of the information learned from the previous epoch should be retained during the current epoch (default = 90%)
+* **Shuffle training data:** Decide how many times the training data should be shuffled (default = once)
+* **Augment training data:** increases the training dataset by scaling/rotating/flipping each object
+* **Mini Batch Size:** Defines the size of each mini batch loaded onto the GPU for computation. Lower this parameter if your GPU runs out of memory during the training process.
+* **Max Epochs:** Maximum number of epochs that the training process should reach before completion.
+* **Execution Environment:** Allows you to train the network over a single GPU, multiple GPUs or CPU (default = auto)
 Important notes:
 
 * Training a neural network requires a video card supporting CUDA architecture and the Deep Learning Toolbox
