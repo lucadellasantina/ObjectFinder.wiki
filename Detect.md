@@ -29,18 +29,18 @@ It opens the Sliced Volume Inspector to validate the detected objects of an imag
 
 Below the main toolbar information about our current project is displayed on 5 combo boxes:
 
-1. **Objects:** It shows objects previously found in the selected image for this project. Objects may be: Renamed/Copied/Erased/Visualised as a map of their position
+1. **Objects:** Shows objects previously found in the selected image for this project. Objects may be: Renamed/Copied/Erased/Visualized as a map of their position
 
-1. **Choose Image:** Select which image will be analysed among the ones saved within the "I" folder. You can check: Image Properties/Render the image/Display a maximum intensity projection/Choose from the gallery fro this project.
+1. **Images:** Shows available image stacks. Select which image will be analysed among the ones saved within the "I" folder. You can check: Image Properties/Render the image/Display a maximum intensity projection/Choose from the gallery fro this project.
 
-1. **Masks:** Select a binary mask to restrict search operations when detecting objects on this project. You can check: Image Properties/Render the masked volume/Display a maximum intensity projection of the masked image/Display a maximum intensity projection of the masked image
+1. **Masks:** Shows available image stacks. Select a binary mask to restrict search operations when detecting objects on this project. You can check: Image Properties/Render the masked volume/Display a maximum intensity projection of the masked image/Display a maximum intensity projection of the masked image.
 
-1. **Skeletons:** Select a skeleton to be used when analising objects on this project. Skeletons may be: Renamed/Imported from file/Erased/Plotted
+1. **Skeletons:** Select a skeleton to be used when analyzing objects on this project. Skeletons may be: Renamed/Imported from file/Erased/Plotted
 
-1. **Choose Validation method:** Select among the object validation methods available. Validated objects may be purged from the current object set here.
-
+1. **Validation method:** Select among the available methods which one to use to discriminate between valid and invalid objects among detected candidates. Invalid objects may be purged from the current object set here.
 
 **Detection Settings:**
+
 * Load/Save settings: Previous settings may be loaded onto any project from file. Current settings may be saved.
 * Objects diameter range: minimum and maximum allowed object diameter within the image volume. The calculator might help to determine the best settings for the objects you are expecting to detect.
 * Detection Algorithm: Iterative thresholding is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillions of objects.
