@@ -27,17 +27,17 @@ Validation changes may be saved onto the current set of objects or onto a new se
 * Neural Net: automatically validate objects using a deep-learning classifier trained by the user
 It opens the Sliced Volume Inspector to validate the detected objects of an image. 
 
-Below the main toolbar information about our current project is displayed on 5 tabs:
+Below the main toolbar information about our current project is displayed on 5 combo boxes:
 
-* **Objects:** It shows objects previously found in the selected image for this project. Objects may be: Renamed/Copied/Erased/Visualised as a map of their position
+1. **Objects:** It shows objects previously found in the selected image for this project. Objects may be: Renamed/Copied/Erased/Visualised as a map of their position
 
-* **Choose Image:** Select which image will be analysed among the ones saved within the "I" folder. You can check: Image Properties/Render the image/Display a maximum intensity projection/Choose from the gallery fro this project.
+1. **Choose Image:** Select which image will be analysed among the ones saved within the "I" folder. You can check: Image Properties/Render the image/Display a maximum intensity projection/Choose from the gallery fro this project.
 
-* **Masks:** Select a binary mask to restrict search operations when detecting objects on this project. You can check: Image Properties/Render the masked volume/Display a maximum intensity projection of the masked image/Display a maximum intensity projection of the masked image
+1. **Masks:** Select a binary mask to restrict search operations when detecting objects on this project. You can check: Image Properties/Render the masked volume/Display a maximum intensity projection of the masked image/Display a maximum intensity projection of the masked image
 
-* **Skeletons:** Select a skeleton to be used when analising objects on this project. Skeletons may be: Renamed/Imported from file/Erased/Plotted
+1. **Skeletons:** Select a skeleton to be used when analising objects on this project. Skeletons may be: Renamed/Imported from file/Erased/Plotted
 
-* **Choose Validation method:** Select among the object validation methods available. Validated objects may be purged from the current object set here.
+1. **Choose Validation method:** Select among the object validation methods available. Validated objects may be purged from the current object set here.
 
 
 **Detection Settings:**
