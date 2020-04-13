@@ -37,16 +37,16 @@ Below the main toolbar, the following five combo-boxes will allow you to define 
 
 This section will allow you to select custom settings for the detection process:
 
-* Load/Save settings: Previous settings may be loaded onto any project from file. Current settings may be saved.
-* Objects diameter range: minimum and maximum allowed object diameter within the image volume. The calculator might help to determine the best settings for the objects you are expecting to detect.
-* Detection Algorithm: Iterative thresholding is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillions of objects.
-* Voxel Connectivity: 
+* **Load/Save settings:** Previous settings may be loaded onto any project from file. Current settings may be saved.
+* **Objects diameter range:** minimum and maximum allowed object diameter within the image volume. The calculator might help to determine the best settings for the objects you are expecting to detect.
+* **Detection Algorithm:** Iterative thresholding (default) is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillions of objects.
+* **Voxel Connectivity:** Defines in how many directions ObjectFinder should look for connected voxels in 3D, available options are 6 (ObjectFinder default, common face), 18 (common face/edge), 26 (ImageJ/Fiji default, common face/edge/corner).  
 * Watershed: Split candidate objects with multiple intensity peak as individual objects using watershed segmentation.
-* Block search: Search the entire volume by splitting into smaller sub-volumes. This option allows calculation of local background level when enabled, as opposed to calculating a single background level for the entire image volume.
-* Local Background: Select between local backgrounds in block search or a single background for the entire image
-* Shape properties: Calculate shape properties of objects such as oblongness and major axis length.
-*Background level: Select how background level is detected among Most common intensity/Minimum Intensity/Standard Deviation
-* Minimum Object Intensity: number of times above background level upon which to detect candidate objects
-* Filter objects on a single Z plane: remove all candidate objects that are spanning only across a single Z plane
-* Filter objects on the mask's edge: remove all candidate objects that are touching the edge of the search mask
-* Filter objects with unstable centroids: remove objects if their center of mass is not stable along Z
+* **Block search:** Search the entire volume by splitting into smaller sub-volumes. This option allows calculation of local background level when enabled, as opposed to calculating a single background level for the entire image volume.
+* **Local Background:** Select between local backgrounds in block search or a single background for the entire image
+* **Shape properties:** Calculate shape properties of objects such as oblongness and major axis length.
+* **Background level:** Select how background level is detected among Most common intensity/Minimum Intensity/Standard Deviation
+* **Minimum Object Intensity:** number of times above background level upon which to detect candidate objects
+* **Filter objects on a single Z plane:** remove all candidate objects that are spanning only across a single Z plane
+* **Filter objects on the mask's edge:** remove all candidate objects that are touching the edge of the search mask
+* **Filter objects with unstable centroids:** remove objects if their center of mass is not stable along Z
