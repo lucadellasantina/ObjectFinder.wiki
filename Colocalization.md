@@ -4,9 +4,11 @@ ObjectFinder allows you to perform colocalization analysis on any detected set o
 
 **Manual Colocalization analysis**
 
-1. From the list to the left, select a set of objects to colocalize
-1. From the list to the right, select 1 or 2 image stacks to colocalize objects with
-1. Press "Colocalize 1 channel" or "Colocalize 2 channels" button to start manual colocalization
+1. From the top list, select a set of objects to colocalize
+1. From second list from the top, select 1 or 2 image stacks to colocalize objects with
+1. Press "Colocalize Manually" button to start manual colocalization
+
+You will be prompted with a sliced volume inspector centered to one object at the time and be asked whether the object colocalizes with the image stack displayed in a different color. Use the mouse wheel to scroll the volume. Objects will be presented to you in random order. You can save the progress to resume later using the "save" button.
 
 **Automated colocalization analysis against a binary mask**
 
