@@ -36,7 +36,13 @@ This section allows you to define custom settings for the training of the select
 * **Mini Batch Size:** Defines the size of each mini batch loaded onto the GPU for computation. Lower this parameter if your GPU runs out of memory during the training process.
 * **Max Epochs:** Maximum number of epochs that the training process should reach before completion.
 * **Execution Environment:** Allows you to train the network over a single GPU, multiple GPUs or CPU (default = auto)
-Important notes:
 
-* Training a neural network requires a video card supporting CUDA architecture and the Deep Learning Toolbox
+**Training buttons (bottom button bar)**
+
+1. **Generate Training Set:** Generates a complete training/validation set from the selected projects listed in the middle panel. Please make sure you have enough space in the selected drive as many images will be created corresponding to each object.
+1. **Train Network:** Starts the training of the network selected from the top panel. You'll be asked to selected the location of the training set generated in the previous step and then a progress plot will be displayed to monitor the training.
+1. **Test Network:** Tests the trained network selected from the top panel against a specific project. Validation status of the objects predicted by the neural net will be compared to the validation status of the objects in the project. 
+
+* Training a neural network requires a video card supporting CUDA architecture and the Deep Learning Toolbox.
+
 * Support for the Network model you want to use for training needs to be installed using MATLAB's AddOn manager, for example to install support for AlexNet models, start the AddOn manager and search for "AlexNet network model" and install that particular addon. This is a one-time operation.
