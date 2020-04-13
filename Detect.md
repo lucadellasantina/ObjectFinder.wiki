@@ -32,7 +32,9 @@ Below the main toolbar, the following five combo-boxes will allow you to define 
 
 1. **Validation method:** Select among the available methods which one to use to discriminate between valid and invalid objects among detected candidates. Invalid objects may be purged from the current object set here.
 
-**Detection Settings:**
+**Object Detection Settings (bottom section)**
+
+This section will allow you to select custom settings for the detection process:
 
 * Load/Save settings: Previous settings may be loaded onto any project from file. Current settings may be saved.
 * Objects diameter range: minimum and maximum allowed object diameter within the image volume. The calculator might help to determine the best settings for the objects you are expecting to detect.
