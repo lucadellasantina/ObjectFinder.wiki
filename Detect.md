@@ -4,17 +4,18 @@
 
 **Main toolbar (top section)**
 
-*Create New Project:* Select the Location, the Images and Masks to be analysed for a new project.
+**Create New Project:** Select the Location, the Images and Masks to be analysed for a new project.
  
-*Open Project:* Select an experiment folder to perform the analysis.
+**Open Project:** Select an experiment folder to perform the analysis.
 Valid folders must contain a subfolder called "I" in which all the image stacks will be stored. Allowed images must be 8-bit .tif files.
 
-*Choose settings:* Respond a few questions about the images to be analyzed for ObjectFinder to determine the best settings for it.
+**Choose settings:** Respond a few questions about the images to be analyzed for ObjectFinder to determine the best settings for it.
 
-*Detect Objects:* This is the main function of ObjectFinder, candidate objects will be searched within the present image volume according to the settings below using the masks and skeletons selected.
+**Detect Objects:** This is the main function of ObjectFinder, candidate objects will be searched within the present image volume according to the settings below using the masks and skeletons selected.
 
-*Validate Objects:* Once found candidate objects, the user is asked to validate them using one of these approaches:
- 1. Volume Inspector: inspect visually the 3D volume and validate objects. The validation may be done manually selecting each object or many objects at the same time by encircling them using the lasso tool. Additionally, two filters may be added to exclude objects by Score/Volume/Brightness/Roundness/Major Axis Length/Z position. Validation changes may be saved onto the current set of objects or onto a new set. 
+**Validate Objects:** Once found candidate objects, the user is asked to validate them using one of these approaches:
+ 1. Sliced Volume Inspector (defualt): inspect visually slice by slice and validate objects. The validation may be done manually selecting each object or many objects at the same time by encircling them using the lasso tool. Additionally, two filters may be added to exclude objects by Score/Volume/Brightness/Roundness/Major Axis Length/Z position. Validation changes may be saved onto the current set of objects or onto a new set. 
+ 1. Volume Inspector: inspect visually the 3D rendered volume and validate objects. Validation may be done selecting thresholds of object statistics such as Score/Volume/Brightness/Roundness/Major Axis Length/Z position. This visualization mode can be slow for large objects set and for computers with limited RAM and GPU specs. 
  1. Bitplane Imaris: inspect visually objects by rendering them within Imaris, validate objects either manually by interacting with them or by defining filters in Imaris of the objects properties (e.g. Volume, Score, Avg Intensity etc...)
  1. Neural Net: automatically validate objects using a deep-learning classifier trained by the user
 
