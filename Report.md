@@ -14,23 +14,17 @@ with different colors, each object has different color than its neighbors.
 
 **Plot Density**
 
-Density By Depth: plots density of objects as a function of Z depth in the volume
-Density Along Skel: plots linear density of objects along the path of a skeleton
-Density Heatmap: plots linear density of objets in the form of a 2D heatmap
-Sholl Analysis: Computes and plots the Sholl analysis of current skeleton
-
-**Plot Position**
-
-Locations XY: plots location of each object as a circle on a Z projection
-Locations XZ: plots location of each object as a circle on a Y projection
-Create Mask: creates and saves inside the "I" folder a binary mask of all voxels belonging to valid objects
+*Density By Depth:* plots density of objects as a function of Z depth in the volume
+*Density Along Skel:* plots linear density of objects along the path of a skeleton
+*Density Heatmap:* plots linear density of objets in the form of a 2D heatmap
+*Sholl Analysis:* Computes and plots the Sholl analysis of current skeleton
 
 **Plot Distribution**
 
-Volume: plots the distribution of objects volume
-Brightness: plots the distribution of objects' brighness
-Sphericity: plots the distribution of objects' oblongness, ranging from 1 (perfect sphere) to 0 (line). Oblongness is calculated comparing the lengths of the three major axes.
-Major axis: plots the distribution length of the objects' major axis
+*Volume distribution:* plots the distribution of objects volume
+*Brightness distribution:* plots the distribution of objects' brightness values
+*Sphericity distribution:* plots the distribution of objects' oblongness, ranging from 1 (perfect sphere) to 0 (line). Oblongness is calculated comparing the lengths of the three major axes.
+*Major axis distribution:* plots the distribution length of the objects' major axis obtained by fitting an ellipsoid to each object
 
 For all distributions, values are fitted against the standard distribution specified in the drop-down box.
 
