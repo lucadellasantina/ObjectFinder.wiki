@@ -41,7 +41,7 @@ This section will allow you to select custom settings for the detection process:
 * **Objects diameter range:** minimum and maximum allowed object diameter within the image volume. The calculator might help to determine the best settings for the objects you are expecting to detect.
 * **Detection Algorithm:** Iterative thresholding (default) is the most accurate algorithm, Local thresholding is less accurate but faster. Use the latter only if expecting to detect trillions of objects.
 * **Voxel Connectivity:** Defines in how many directions ObjectFinder should look for connected voxels in 3D, available options are 6 (ObjectFinder default, common face), 18 (common face/edge), 26 (ImageJ/Fiji default, common face/edge/corner).  
-* Watershed: Split candidate objects with multiple intensity peak as individual objects using watershed segmentation.
+* **Watershed:** Split candidate objects with multiple intensity peak as individual objects using watershed segmentation.
 * **Block search:** Search the entire volume by splitting into smaller sub-volumes. This option allows calculation of local background level when enabled, as opposed to calculating a single background level for the entire image volume.
 * **Local Background:** Select between local backgrounds in block search or a single background for the entire image
 * **Shape properties:** Calculate shape properties of objects such as oblongness and major axis length.
