@@ -17,19 +17,44 @@ You will be prompted with a sliced volume inspector centered to one object at th
 1. Choose an overlap threshold to consider objects colocalized, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume. 
 1. Press "Colocalize Binary Mask"
 
-**Automated colocalization analysis against another set of objects**
+**Automated colocalization analysis of nearest neighbors**
 
 ![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize_objects.png)
 
-1. From 2 sets of objects from the list to the left, the first set of objects selected will be the reference objects.
-1. Choose an overlap threshold to consider objects colocalized, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume. 
-1. Press "Nearest Neighbors"
+1. Select 2 sets of objects from the top list, the first set of objects selected will be the reference objects, the second set will be the colocalizing (test) objects.
+1. Choose an overlap threshold to consider objects colocalized, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume (defualt 50%)
+1. Choose whether colocalized objects centroids must be within a critical distance (default Infinite)
+1 Choose whether the centroid of colocalized object must fall within the perimeter of the reference object (default disabled)
+1. Press the button "Nearest Neighbors"
+
+**Automated colocalization analysis of engulfed objects**
+
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_colocalize_objects.png)
+
+1. Select 2 sets of objects from the top list, the first set of objects selected will be the reference objects, the second set will be the engulfed (test) objects.
+1. Choose an overlap threshold to consider objects engulfed, either a fixed amount of voxel overlap or a constant fraction of the reference object's volume (defualt 50%)
+1. Choose whether colocalized objects centroids must be within a critical distance (default Infinite)
+1 Choose whether the centroid of colocalized object must fall within the perimeter of the reference object (default disabled)
+1. Press the button "Engulfed objects"
 
 Once the colocalization analysis is done, a new item will be added to the list of processed channels.
-Optionally, you can check the box "Save colocalized as a new set of objects" to create a new set of objects in which validad objects are only the ones colocalized.
 
-**Colocalization statistics and manual verification**
+Optionally, you can check the box "Save colocalized objects" and "Save not colocalized objects" to create a new sets of objects representing only colocalized/non-colocalized, respectively.
 
-Select a colocalization analysis from the processed channels list to display its info and colocalization rate, in case two channels were colocalized with the objects, a double-colocalization rate will be displayed.
+**Review Completed analysis (bottom panel)**
 
-You can manually verify colocalized and double-colocalized objects by pressing the correspondent buttons, you'll be asked to validate manually the co-localization status those objects.
+Select a colocalization analysis from the processed channels list to display its info and colocalization rate.
+
+If two channels were colocalized with the objects at the same time,  a double-colocalization rate will be displayed. 
+
+If an engulfed objects colocalization was performed, the number of engulfed objects will be displayes.
+
+* **Check Colocalized/not-Colocalized:** You can manually verify colocalized and non-objects by pressing the "Check Colocalized" and "Check not Colocalized" buttons, you'll be asked to validate manually the co-localization status of each object presented to you in a random order.
+
+* **Colocalization statistics:** Plots the number of colocalized/engulfed objects
+
+* **Save colocalization stats:** Saves the colocalization table to disk
+
+* **Remove colocalization analysis:** Deletes the selected colocalization analysis from disk. This action is permanent!
+
+* **Clear colocalization analysis list:** Deletes all listed colocalization analyses from disk. This action is permanent!
