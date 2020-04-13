@@ -2,7 +2,7 @@
 
 ![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_detect.png)
 
-**Main toolbar**
+**Main toolbar (top section)**
 
 *Create New Project:* Select the Location, the Images and Masks to be analysed for a new project.
  
@@ -18,7 +18,9 @@ Valid folders must contain a subfolder called "I" in which all the image stacks 
  1. Bitplane Imaris: inspect visually objects by rendering them within Imaris, validate objects either manually by interacting with them or by defining filters in Imaris of the objects properties (e.g. Volume, Score, Avg Intensity etc...)
  1. Neural Net: automatically validate objects using a deep-learning classifier trained by the user
 
-Below the main toolbar information about our current project is displayed on 5 combo boxes:
+**Combo boxes (middle section)**
+
+Below the main toolbar, the following five combo-boxes will allow you to define players of the object detection process:
 
 1. **Objects:** Shows objects previously found in the selected image for this project. Objects may be: Renamed/Copied/Erased/Visualized as a map of their position
 
