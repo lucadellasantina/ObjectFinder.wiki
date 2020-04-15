@@ -19,6 +19,8 @@ To begin your analysis, choose "create new project", a secondary window will gui
 1. Click "Choose Settings" and respond to the questions about the objects you expect to find in the new window.
 1. Click "Search Objects to start the detection process. Depending on the size of your image stack and the speed of your computer, this process can take from seconds to many minutes.
 
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_new_project.png)
+
 **Review and Validate objects**
 1. After the detection is done, click "Validate Objects" to visually review the results.
 1. A new windows will display the image stack slice by slice. You can scroll to different slices using your mouse wheel or the white scroll bar at the bottom of this window. You can zoom in/out using the buttons "+/-" in the sidebar and you can move your field of view by clicking on a new position in the left panel.
