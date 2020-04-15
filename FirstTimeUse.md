@@ -19,7 +19,7 @@ To begin your analysis, choose "create new project", a secondary window will gui
 1. Click "Choose Settings" and respond to the questions about the objects you expect to find in the new window.
 1. Click "Search Objects to start the detection process. Depending on the size of your image stack and the speed of your computer, this process can take from seconds to many minutes.
 
-![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_new_project.png)
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_detect_settings.png)
 
 **Review and Validate objects**
 1. After the detection is done, click "Validate Objects" to visually review the results.
