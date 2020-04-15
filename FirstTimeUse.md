@@ -1,6 +1,6 @@
 Start Object Finder from your MATLAB's app toolbar, the main window of this app will have a series of tabs and buttons as in this screenshot:
 
-![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_detect_toolbar.png)
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_detect_tools.png)
 
 **New Project**
 
@@ -29,4 +29,4 @@ To begin your analysis, choose "create new project", a secondary window will gui
 1. You can validate all objects meeting specific criteria alltogether by using the two filters comboboxes in the toolbar. For example you can filter all objects with detection score higher than 10 by choosing "Score" as the first filter and then choosing the condition ">=" and setting the value 10. Objects will be recolored in the right panel according to the new validation (green) / rejection (red) status.
 1. When satisfied of the final valid objects, click "Save" to close the inspector
 
-**Visualize and export statistics**
+![](https://lucadellasantina.github.io/ObjectFinder/wiki_images/GUI_detect_validation.png)
